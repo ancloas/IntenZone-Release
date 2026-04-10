@@ -1,0 +1,126 @@
+INTENZONE — END USER LICENSE AGREEMENT (EULA)
+Copyright (c) 2026 Bubble Of Thoughts
+All Rights Reserved.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+PLEASE READ THIS LICENSE AGREEMENT CAREFULLY BEFORE
+INSTALLING OR USING INTENZONE.
+
+BY INSTALLING, COPYING, OR OTHERWISE USING INTENZONE,
+YOU AGREE TO BE BOUND BY THE TERMS OF THIS AGREEMENT.
+IF YOU DO NOT AGREE, DO NOT INSTALL OR USE THIS SOFTWARE.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. GRANT OF LICENSE
+
+   Bubble Of Thoughts ("Licensor") grants you a limited,
+   non-exclusive, non-transferable, revocable license to
+   install and use Intenzone ("Software") solely for your
+   own personal, non-commercial purposes on devices you
+   own or control.
+
+2. RESTRICTIONS
+
+   You may NOT:
+
+   a) Copy, modify, merge, distribute, or sublicense the
+      Software or any portion of it.
+
+   b) Reverse engineer, decompile, disassemble, or attempt
+      to derive the source code of the Software.
+
+   c) Use the Software for any commercial purpose or for
+      any public display, whether commercial or
+      non-commercial.
+
+   d) Remove or alter any proprietary notices, labels,
+      or marks on the Software.
+
+   e) Transfer, sell, rent, lease, or lend the Software
+      to any third party.
+
+   f) Use the Software to build a similar or competing
+      product or service.
+
+3. INTELLECTUAL PROPERTY
+
+   Intenzone, including but not limited to its source code,
+   design, algorithms, gamification system, intent coin
+   mechanism, user interface, graphics, and underlying
+   concepts, is and remains the exclusive intellectual
+   property of Bubble Of Thoughts.
+
+   The concept of intent-based focus tracking with coin
+   rewards, the Intenzone name, and all associated branding
+   are proprietary to Bubble Of Thoughts.
+
+   Nothing in this Agreement transfers any intellectual
+   property rights to you. You acquire only the limited
+   right to use the Software as expressly stated herein.
+
+4. PRIVACY
+
+   Intenzone operates entirely on your local machine.
+   It does not collect, transmit, or store any personal
+   data on external servers.
+
+   All data including focus sessions, coin balance,
+   blocked sites, and activity history is stored locally
+   at:
+
+   C:\Users\{YourName}\AppData\Local\BubbleOfThoughts\Intenzone\
+
+   You may delete this folder at any time to remove all
+   app data from your device.
+
+5. DISCLAIMER OF WARRANTIES
+
+   THE SOFTWARE IS PROVIDED "AS IS" WITHOUT WARRANTY OF
+   ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED
+   TO WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+   PARTICULAR PURPOSE, AND NON-INFRINGEMENT.
+
+   BUBBLE OF THOUGHTS DOES NOT WARRANT THAT THE SOFTWARE
+   WILL BE ERROR-FREE OR UNINTERRUPTED.
+
+6. LIMITATION OF LIABILITY
+
+   IN NO EVENT SHALL BUBBLE OF THOUGHTS BE LIABLE FOR ANY
+   INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR
+   CONSEQUENTIAL DAMAGES ARISING OUT OF OR IN CONNECTION
+   WITH THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY
+   OF SUCH DAMAGES.
+
+   THE LICENSOR'S TOTAL LIABILITY SHALL NOT EXCEED THE
+   AMOUNT YOU PAID FOR THE SOFTWARE.
+
+7. TERMINATION
+
+   This license is effective until terminated. It will
+   terminate automatically if you fail to comply with any
+   term of this Agreement.
+
+   Upon termination, you must destroy all copies of the
+   Software in your possession.
+
+8. GOVERNING LAW
+
+   This Agreement shall be governed by and construed in
+   accordance with the laws of India. Any disputes arising
+   under this Agreement shall be subject to the exclusive
+   jurisdiction of the courts of Madhya Pradesh, India.
+
+9. ENTIRE AGREEMENT
+
+   This Agreement constitutes the entire agreement between
+   you and Bubble Of Thoughts concerning Intenzone and
+   supersedes all prior agreements.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Bubble Of Thoughts
+© 2026 All Rights Reserved.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
